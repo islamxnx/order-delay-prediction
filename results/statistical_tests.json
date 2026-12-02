@@ -1,0 +1,130 @@
+{
+  "group_differences": [
+    {
+      "feature": "Customer_care_calls",
+      "late_mean": 3.9935238095238095,
+      "ontime_mean": 4.153000845308537,
+      "ttest_p": 1.6472133614544164e-10,
+      "mwu_p": 6.797878703696088e-10
+    },
+    {
+      "feature": "Customer_rating",
+      "late_mean": 2.998095238095238,
+      "ontime_mean": 2.9554804170188786,
+      "ttest_p": 0.16606503080883436,
+      "mwu_p": 0.1665604991451618
+    },
+    {
+      "feature": "Cost_of_the_Product",
+      "late_mean": 207.5257142857143,
+      "ontime_mean": 214.9898562975486,
+      "ttest_p": 7.44673107037004e-13,
+      "mwu_p": 2.2724804035355875e-12
+    },
+    {
+      "feature": "Prior_purchases",
+      "late_mean": 3.4958095238095237,
+      "ontime_mean": 3.68160045083122,
+      "ttest_p": 1.980517327256243e-08,
+      "mwu_p": 1.594039718485287e-13
+    },
+    {
+      "feature": "Discount_offered",
+      "late_mean": 18.911809523809524,
+      "ontime_mean": 5.539588616511693,
+      "ttest_p": 0.0,
+      "mwu_p": 7.20121840318455e-222
+    },
+    {
+      "feature": "Weight_in_gms",
+      "late_mean": 3266.2354285714287,
+      "ontime_mean": 4167.065088757397,
+      "ttest_p": 4.504248253579426e-146,
+      "mwu_p": 1.0977240611226456e-140
+    }
+  ],
+  "chi_square": [
+    {
+      "feature": "Warehouse_block",
+      "chi2": 0.48110027482887885,
+      "p_value": 0.9753145964726481,
+      "dof": 4
+    },
+    {
+      "feature": "Mode_of_Shipment",
+      "chi2": 0.43006791577650505,
+      "p_value": 0.8065140521982519,
+      "dof": 2
+    },
+    {
+      "feature": "Product_importance",
+      "chi2": 12.496996231707483,
+      "p_value": 0.0019333556330005928,
+      "dof": 2
+    },
+    {
+      "feature": "Gender",
+      "chi2": 0.274372858484054,
+      "p_value": 0.6004133915718467,
+      "dof": 1
+    }
+  ],
+  "correlations": [
+    {
+      "feature": "Customer_care_calls",
+      "r": -0.06855359882741001,
+      "p_value": 1.2170384419591054e-10
+    },
+    {
+      "feature": "Customer_rating",
+      "r": 0.014763624827355612,
+      "p_value": 0.16612868260041563
+    },
+    {
+      "feature": "Cost_of_the_Product",
+      "r": -0.07628255326808715,
+      "p_value": 7.781169876891931e-13
+    },
+    {
+      "feature": "Prior_purchases",
+      "r": -0.05998544266125758,
+      "p_value": 1.790793684595188e-08
+    },
+    {
+      "feature": "Discount_offered",
+      "r": 0.4006832158315125,
+      "p_value": 0.0
+    },
+    {
+      "feature": "Weight_in_gms",
+      "r": -0.27042474006499817,
+      "p_value": 2.6936609495526195e-147
+    }
+  ],
+  "outliers": [
+    {
+      "feature": "Customer_care_calls",
+      "outlier_share": 0.0
+    },
+    {
+      "feature": "Customer_rating",
+      "outlier_share": 0.0
+    },
+    {
+      "feature": "Cost_of_the_Product",
+      "outlier_share": 0.0
+    },
+    {
+      "feature": "Prior_purchases",
+      "outlier_share": 0.09148766905330151
+    },
+    {
+      "feature": "Discount_offered",
+      "outlier_share": 0.20434140243209456
+    },
+    {
+      "feature": "Weight_in_gms",
+      "outlier_share": 0.0
+    }
+  ]
+}
