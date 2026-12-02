@@ -1,0 +1,8 @@
+{
+  "default_threshold": 0.5,
+  "best_f1_threshold": 0.1,
+  "best_f1": 0.7473309608540926,
+  "recall_oriented_threshold": 0.4,
+  "recall_oriented_precision": 0.6310483870967742,
+  "recall_oriented_recall": 0.8942857142857142
+}
