@@ -54,7 +54,16 @@ CATEGORICAL_FEATURES = [
 TARGET = "ArrivedLate"
 
 
+DATA_URL = ("https://raw.githubusercontent.com/jkapila/mltreelib/main/"
+            "benchmarks/elo_cla_data/E-CommereShippingData_train.csv")
+
+
 def load_data():
+    # The dataset is a public copy of the Kaggle E-Commerce Shipping data.
+    # If data/Train.csv is not present, download it.
+    if not os.path.exists(DATA_PATH):
+        os.makedirs(os.path.dirname(DATA_PATH), exist_ok=True)
+        pd.read_csv(DATA_URL).to_csv(DATA_PATH, index=False)
     df = pd.read_csv(DATA_PATH)
     df["late"] = (df[TARGET] == "Yes").astype(int)
     return df
