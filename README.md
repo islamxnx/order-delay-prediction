@@ -9,7 +9,7 @@ Built with Python, pandas, scikit-learn, SciPy and matplotlib.
 Public "E-Commerce Shipping Data" (Kaggle, *Customer Analytics*):
 https://www.kaggle.com/datasets/prachi13/customer-analytics
 
-`data/Train.csv` - 8,799 orders, 10 features (warehouse block, shipment mode,
+`data/Train.csv` (downloaded automatically on the first run from a public copy of the dataset) - 8,799 orders, 10 features (warehouse block, shipment mode,
 customer care calls, rating, product cost, prior purchases, product importance,
 discount offered, weight) and the label `ArrivedLate` (Yes/No).
 59.7% of the orders in the data arrived late.
@@ -75,6 +75,5 @@ and a full run log.
 ## Files
 
 - `order_delay_prediction.py` - the whole pipeline (EDA, tests, models, evaluation).
-- `data/Train.csv` - the dataset.
-- `results/` - metrics, figures and the run log.
+- `results/` - metrics, figures (SVG) and the run log.
 - `requirements.txt` - dependencies.
